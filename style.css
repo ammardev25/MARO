@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(135deg, rgb(0, 48, 121), #009790);
+    min-height: 100vh;
+    color: white;
+    background-attachment: fixed;
+}
+
+header {
+    background-color: rgba(0, 129, 161, 0.8);
+    width: 100%;
+    position: fixed;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.8em;
+}
+
+.navigation a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 30px;
+    transition: 0.3s;
+}
+
+.navigation a:hover { color: aqua; }
+
+section { padding: 100px 10%; }
+
+.main {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.main h2 span {
+    color: aqua;
+    font-size: 2.5em;
+    font-weight: 700;
+}
+
+/* --- أنيميشن زر الكونتاكت --- */
+/* --- تعديل زر الكونتاكت الشفاف --- */
+.main-btn {
+    color: aqua; /* لون النص */
+    background-color: transparent; /* جعل الخلفية شفافة */
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 600;
+    display: inline-block;
+    padding: 15px 35px;
+    border: 2px solid aqua; /* إضافة إطار بلون أكوا */
+    border-radius: 50px;
+    transition: 0.5s ease; /* سرعة التحول */
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);
+}
+
+/* --- التأثير عند مرور الماوس --- */
+.main-btn:hover {
+    background-color: aqua; /* تغيير الخلفية للون أكوا */
+    color: #003079; /* تغيير لون النص ليصبح داكناً عند التحويم للقراءة */
+    transform: scale(1.1);
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.6); /* وهج قوي عند التحويم */
+}
+
+/* --- أنيميشن الكروت --- */
+.content {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    width: 19em;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    transition: 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* حركة ارتدادية */
+}
+
+.card:hover {
+    transform: translateY(-15px) rotate(2deg); /* حركة للأعلى مع ميلان بسيط */
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.icon {
+    color: aqua;
+    font-size: 3.5em;
+    margin-bottom: 15px;
+    transition: 0.5s;
+}
+
+.card:hover .icon {
+    transform: scale(1.2);
+    color: #fff;
+}
+.title h5 {
+    padding-right: 45px;
+}
